@@ -1,0 +1,235 @@
+# 🎵 Spotify Music Data Pipeline & Analytics Dashboard
+
+An end-to-end Data Engineering project designed to extract, transform, store and analyze Spotify music data. The project implements an ETL pipeline using Python and SQL, with an interactive analytics dashboard built using Streamlit and Plotly.
+
+## 📌 Project Overview
+
+This project demonstrates a practical data engineering workflow, from raw data collection to interactive data visualization. It processes historical Spotify music metadata to generate meaningful insights into track popularity, artist statistics, music genres and audio characteristics.
+
+## 🚀 Features
+
+- End-to-end ETL data pipeline
+- Data cleaning and preprocessing
+- Missing value handling and duplicate removal
+- SQLite database integration
+- SQL-based data analysis
+- Interactive music analytics dashboard
+- Genre and popularity filters
+- Track popularity distribution
+- Energy and danceability analysis
+- Top 10 popular tracks
+- Interactive dataset exploration
+- Filtered CSV data export
+- Spotify-inspired dark theme
+
+## 🛠️ Tech Stack
+
+| Technology | Purpose |
+|---|---|
+| Python | Data processing and application development |
+| SQL | Database queries and analytics |
+| Pandas | Data cleaning and transformation |
+| SQLite | Structured data storage |
+| Streamlit | Interactive web dashboard |
+| Plotly | Interactive data visualization |
+| Google Colab | ETL pipeline development |
+| GitHub | Version control and source code management |
+| Streamlit Cloud | Application deployment |
+
+## 🏗️ Project Architecture
+
+```text
+Spotify Music Dataset (CSV)
+            │
+            ▼
+     Data Extraction
+       Python / Pandas
+            │
+            ▼
+    Data Transformation
+  Cleaning and Validation
+            │
+            ▼
+       Data Loading
+      SQLite Database
+            │
+            ▼
+       SQL Analytics
+            │
+            ▼
+   Streamlit + Plotly
+  Interactive Dashboard
+```
+
+## ⚙️ ETL Pipeline
+
+### 1. Extract
+
+- Collect historical Spotify music data from a public dataset.
+- Import raw CSV data using Pandas.
+- Explore dataset structure, columns and data types.
+
+### 2. Transform
+
+- Handle missing values.
+- Remove duplicate track-genre records.
+- Standardize text values.
+- Validate popularity and audio feature ranges.
+- Convert track duration from milliseconds to minutes.
+- Categorize tracks based on popularity.
+
+### 3. Load
+
+- Create a SQLite database.
+- Store the cleaned and transformed music records.
+- Retrieve structured data using SQL queries.
+
+## 📊 Dashboard Analytics
+
+The interactive dashboard provides insights into:
+
+- Total unique tracks
+- Total artist credits
+- Total music genres
+- Average track duration
+- Top genres by average popularity
+- Track popularity distribution
+- Energy vs. danceability
+- Most popular tracks
+
+Users can filter music records by genre and popularity and download the filtered dataset for further analysis.
+
+## 🗄️ Database Schema
+
+| Column | Data Type |
+|---|---|
+| track_id | TEXT |
+| track_name | TEXT |
+| artists | TEXT |
+| album_name | TEXT |
+| popularity | INTEGER |
+| duration_ms | INTEGER |
+| track_genre | TEXT |
+| danceability | REAL |
+| energy | REAL |
+| tempo | REAL |
+| duration_minutes | REAL |
+| popularity_level | TEXT |
+
+## 📂 Project Structure
+
+```text
+spotify-music-data-pipeline/
+│
+├── app.py
+├── spotify.db
+├── requirements.txt
+└── README.md
+```
+
+## 💻 Installation & Setup
+
+### Clone the repository
+
+```bash
+git clone https://github.com/Karthi8822-glitch/spotify-music-data-pipeline.git
+```
+
+### Navigate to the project directory
+
+```bash
+cd spotify-music-data-pipeline
+```
+
+### Create a virtual environment
+
+```bash
+python3 -m venv .venv
+```
+
+### Activate the virtual environment (macOS/Linux)
+
+```bash
+source .venv/bin/activate
+```
+
+### Install dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### Run the application
+
+```bash
+streamlit run app.py
+```
+
+Open the application in your browser:
+
+```text
+http://localhost:8501
+```
+
+## 🌐 Deployment
+
+The dashboard is compatible with Streamlit Community Cloud and Render.
+
+For Streamlit Community Cloud:
+
+- Connect the GitHub repository.
+- Select the main branch.
+- Set app.py as the entry point.
+- Deploy the application.
+
+## 📁 Dataset
+
+Source: [Spotify Tracks Dataset – Kaggle](https://www.kaggle.com/datasets/maharshipandya/-spotify-tracks-dataset)
+
+The original dataset contains approximately 114,000 track entries across various music genres, including track metadata, popularity scores and audio characteristics.
+
+The project uses historical data rather than live Spotify API data. Popularity scores do not necessarily represent current listening trends.
+
+## 🎯 Learning Outcomes
+
+- Data Engineering fundamentals
+- ETL pipeline development
+- Data extraction and transformation
+- Data cleaning and validation
+- SQL database management
+- Exploratory data analysis
+- Interactive dashboard development
+- Cloud application deployment
+- Git and GitHub version control
+
+## 🔮 Future Enhancements
+
+- Live data ingestion through authorized APIs
+- Automated ETL pipelines
+- PostgreSQL and Supabase integration
+- Apache Airflow workflow orchestration
+- Incremental data loading
+- Data quality monitoring
+- Database query optimization
+- Advanced music analytics
+
+## 👨‍💻 Author
+
+**Karthikeyan R**
+
+B.E. Electronics and Communication Engineering Student
+
+Aspiring Data Engineer & Full Stack Developer
+
+- GitHub: [Karthi8822-glitch](https://github.com/Karthi8822-glitch)
+- Portfolio: [Karthikeyan Portfolio](https://karthikeyan-portfolio-dev.vercel.app/)
+
+## ⚠️ Disclaimer
+
+This project is developed for educational and portfolio purposes. It is not affiliated with or endorsed by Spotify. All music metadata belongs to its respective owners and is subject to the original dataset's licensing terms.
+
+---
+
+⭐ If you find this project useful, consider giving the repository a star!
+
+**Built with Python, SQL and a passion for Data Engineering.**
